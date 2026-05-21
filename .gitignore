@@ -1,0 +1,28 @@
+﻿# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Generated pipeline artifacts
+normalized_tickets.json
+triage_predictions.json
+review_overrides.json
+final_queue.json
+queue_summary.md
+escalations.json
+llm_calls.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
